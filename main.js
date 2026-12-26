@@ -1,7 +1,7 @@
 //============================================================
 // CONFIG — Spotify Client ID
 // ============================================================
-const CLIENT_ID = '348f543b314b4a6e8596b4c20e41cdab'; // Spotify Client ID — แก้ค่านี้ตรงนี้
+const CLIENT_ID = 'd9b04489f9604359a8f868a618ea872f'; // Spotify Client ID — แก้ค่านี้ตรงนี้
 const REDIRECT_URI = window.location.origin;
 
 // ---------- สัญลักษณ์ E (Explicit = เนื้อหาไม่เหมาะสม) ----------
